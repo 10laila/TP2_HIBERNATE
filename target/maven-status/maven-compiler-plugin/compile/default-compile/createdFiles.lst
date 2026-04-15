@@ -1,0 +1,7 @@
+com\example\service\UtilisateurService.class
+com\example\service\SalleService.class
+com\example\App.class
+com\example\model\Utilisateur.class
+com\example\service\CrudService.class
+com\example\model\Salle.class
+com\example\service\AbstractCrudService.class
